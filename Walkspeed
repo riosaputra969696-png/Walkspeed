@@ -1,0 +1,10 @@
+local Players = game:GetService("Players")
+
+local function SetWalkspeed(speed)
+    local plr = Players.LocalPlayer
+    local char = plr.Character or plr.CharacterAdded:Wait()
+    local hum = char:WaitForChild("Humanoid")
+    hum.WalkSpeed = speed
+end
+
+SetWalkspeed(50)
